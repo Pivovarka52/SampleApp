@@ -28,8 +28,8 @@ namespace SampleApp.API.Extensions
                         Description = "API для пользователей",
                         Contact = new OpenApiContact
                         {
-                            Url = new Uri("https://github.com/staslesogorov"),
-                            Email = "14ib233@stud.scc",
+                            Url = new Uri("http://github.com/Pivovarka52/SampleApp"),
+                            Email = "17ib233@stud.scc",
                         },
                     }
                 );
